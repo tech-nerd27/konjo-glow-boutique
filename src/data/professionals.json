@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "name": "Eden Tadesse",
+    "specialty": "Makeup Artist",
+    "experience": "8 Years",
+    "rating": 4.9,
+    "image": "https://storage.googleapis.com/dala-prod-public-storage/generated-images/cb8a52ed-085d-46a8-8313-bdcba27b64e0/professional-artist-40259db2-1783510999131.webp"
+  },
+  {
+    "id": "2",
+    "name": "Samuel Bekele",
+    "specialty": "Hair Stylist",
+    "experience": "10 Years",
+    "rating": 4.8,
+    "image": "https://storage.googleapis.com/dala-prod-public-storage/generated-images/cb8a52ed-085d-46a8-8313-bdcba27b64e0/male-professional-stylist-883bf879-1783511785670.webp"
+  }
+]

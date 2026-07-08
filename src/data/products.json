@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "name": "Radiant Glow Serum",
+    "category": "Skincare",
+    "price": 1200,
+    "image": "https://storage.googleapis.com/dala-prod-public-storage/generated-images/cb8a52ed-085d-46a8-8313-bdcba27b64e0/skincare-collection-887d6efb-1783510998636.webp",
+    "description": "Infused with natural Ethiopian oils for a radiant finish.",
+    "featured": true
+  },
+  {
+    "id": "2",
+    "name": "Velvet Matte Lipstick",
+    "category": "Makeup",
+    "price": 850,
+    "image": "https://storage.googleapis.com/dala-prod-public-storage/generated-images/cb8a52ed-085d-46a8-8313-bdcba27b64e0/makeup-collection-f7a696fa-1783510999407.webp",
+    "description": "Long-lasting matte finish in a beautiful rose pink shade.",
+    "featured": true
+  },
+  {
+    "id": "3",
+    "name": "Nourishing Hair Mask",
+    "category": "Hair Care",
+    "price": 1500,
+    "image": "https://storage.googleapis.com/dala-prod-public-storage/generated-images/cb8a52ed-085d-46a8-8313-bdcba27b64e0/hair-care-collection-10db2053-1783510998945.webp",
+    "description": "Deeply hydrates and strengthens hair with organic extracts.",
+    "featured": true
+  },
+  {
+    "id": "4",
+    "name": "Royal Oud Fragrance",
+    "category": "Fragrances",
+    "price": 3500,
+    "image": "https://storage.googleapis.com/dala-prod-public-storage/generated-images/cb8a52ed-085d-46a8-8313-bdcba27b64e0/fragrance-collection-ce5b1ce8-1783510999570.webp",
+    "description": "A sophisticated scent inspired by Ethiopian heritage.",
+    "featured": false
+  }
+]

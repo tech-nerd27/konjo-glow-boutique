@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "name": "Bridal Makeup",
+    "category": "Makeup",
+    "price": 5000,
+    "duration": "120 min"
+  },
+  {
+    "id": "2",
+    "name": "Traditional Hair Styling",
+    "category": "Hair Services",
+    "price": 1200,
+    "duration": "60 min"
+  },
+  {
+    "id": "3",
+    "name": "Luxury Facial",
+    "category": "Facial",
+    "price": 2500,
+    "duration": "45 min"
+  }
+]
